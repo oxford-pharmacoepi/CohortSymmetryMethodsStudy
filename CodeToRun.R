@@ -4,6 +4,7 @@
 # renv::activate()
 renv::restore()
 
+library(CohortSymmetry)
 library(CDMConnector)
 library(readr)
 library(DBI)
@@ -14,7 +15,6 @@ library(dbplyr)
 library(here)
 library(tidyr)
 library(CodelistGenerator)
-library(DrugUtilisation)
 library(PatientProfiles)
 library(visOmopResults)
 library(omopgenerics)
@@ -22,8 +22,6 @@ library(lubridate)
 library(CirceR)
 library(ggplot2)
 library(xlsx)
-library(IncidencePrevalence)
-library(CohortSymmetry)
 library(RPostgres)
 library(cli)
 library(tictoc)
@@ -32,7 +30,6 @@ library(plot.matrix)
 library(readxl)
 library(here)
 library(tictoc)
-library(pheatmap)
 library(OmopSketch)
 
 # Set the short name/acronym for your database (to be used in the titles of reports, etc) -----
@@ -76,7 +73,10 @@ cdm <- CDMConnector::cdmFromCon(con = db,
                                 writePrefix = table_stem,
                                 cdmName = db_name)
 # min cell count
-minCellCount <- 5
+minCellCount <- 10
+
+# start date
+starting_date <- "..."
 
 # Run the study ------
 source(here("RunAnalysis.R"))
