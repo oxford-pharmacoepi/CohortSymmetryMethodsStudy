@@ -2,10 +2,10 @@ CohortSymmetry Methods Study
 ========================================================================================================================================================
 
 ## Introduction
-This repository contains the study code introducing the CohortSymmetry package with postive and negative benchmarkers.
+This repository contains the study code introducing the CohortSymmetry package with clinically selected postive and negative controls.
 
 ## Study contact
-Danielle Newby (danielle.newby@ndorms.ox.ac.uk
+Danielle Newby (danielle.newby@ndorms.ox.ac.uk)
 
 ## Running the analysis
 1) Download this entire repository (you can download as a zip folder using Code -> Download ZIP, or you can use GitHub Desktop). 
@@ -14,5 +14,5 @@ Danielle Newby (danielle.newby@ndorms.ox.ac.uk
 4) After running you should then have a zip folder with results to share in your output folder.
 
 ## Results
-Please see the direct two csvs under the Results folder, it consists of every results
-in the subfolders. 
+Please see the csvs under the Results folder, it consists of every results
+in the subfolders. To process results see Extras file.
