@@ -12,7 +12,6 @@ results[["snapshot"]] <- OmopSketch::summariseOmopSnapshot(cdm)
 results[["obs_period"]] <- OmopSketch::summariseObservationPeriod(cdm$observation_period)
 
 # study parameters
-starting_date <- as.Date("2010-01-01")
 ending_date <- as.Date("2022-01-01")
 
 # cohort generation
@@ -21,12 +20,12 @@ source(here("1_InstantiateCohorts","InstantiateCohorts.R"))
 log("- Cohorts generated for CohortSymmetry")
 
 # run main analysis ------------
-log("- Running cohort symmetry")
+log("- Running primary analysis default settings")
 source(here("2_Analysis", "CohortSymmetry.R"))
-log("- Main analysis done")
+log("- Primary analysis done")
 
 # varying parameters ------------
-log("- Running PSSA whilst varying parameters")
+log("- Running sensitivity analysis varying parameters")
 source(here("2_Analysis", "ParameterVariations.R"))
 log("- Sensitivity analysis done")
 
